@@ -2,10 +2,10 @@
 
 在浏览器里改一份世界工程，或把相同文件交给引擎和评测工具。作品包含规则、角色决策条件和展示文字。评分方法由评测者另定。
 
-| 工程 | 试玩 | 改编 |
-| --- | --- | --- |
-| [一库银，两封急报](worlds/court.json) · 五席争用两封银票 | [执掌朝局](https://qy-777.github.io/megumi-lab/preview/create/?demo=court&mode=play) | [修改预算与问责](https://qy-777.github.io/megumi-lab/preview/create/?demo=court&mode=edit) |
-| [我们本来不会认识](worlds/signal.json) · 四个人，四个傍晚 | [选择去处](https://qy-777.github.io/megumi-lab/preview/create/?demo=signal&mode=play) | [修改相遇条件](https://qy-777.github.io/megumi-lab/preview/create/?demo=signal&mode=edit) |
+| 工程 | 试玩 | 改编 | Benchmark |
+| --- | --- | --- | --- |
+| [一库银，两封急报](worlds/court.json) · 五席争用两封银票 | [执掌朝局](https://qy-777.github.io/megumi-lab/preview/create/?demo=court&mode=play) | [修改预算与问责](https://qy-777.github.io/megumi-lab/preview/create/?demo=court&mode=edit) | [五席换策](https://qy-777.github.io/megumi-benchmark/#world/court) |
+| [我们本来不会认识](worlds/signal.json) · 四个人，四个傍晚 | [选择去处](https://qy-777.github.io/megumi-lab/preview/create/?demo=signal&mode=play) | [修改相遇条件](https://qy-777.github.io/megumi-lab/preview/create/?demo=signal&mode=edit) | [四席换策](https://qy-777.github.io/megumi-benchmark/#world/signal) |
 
 ## 从自己的作品开始
 
