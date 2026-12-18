@@ -1,0 +1,17 @@
+name: Compile and replay public projects
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  worlds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      MEGUMI_SANDBOX_MODE: "1"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: python -m pip install 'https://github.com/qy-777/megumi/releases/download/engine-v2.0.0rc14/megumi_engine-2.0.0rc14-py3-none-any.whl#sha256=21540a029f425094c022fc48d009c7f2151b1e3caf811ddf2bb1deb40569f31b'
+      - run: python -I verify.py
